@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://malibu.tech">
-    <img src="../assets/malibu-banner.png" alt="Malibu" width="100%" />
+    <img src="https://raw.githubusercontent.com/MalibuAI/.github/main/assets/malibu-banner.png" alt="Malibu" width="100%" />
   </a>
 </p>
 
